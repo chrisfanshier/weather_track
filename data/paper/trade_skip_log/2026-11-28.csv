@@ -17,3 +17,23 @@ id,run_at,station,target_date,ticker,side,reason,detail
 16,2026-11-28T04:41:06Z,KSFO,2026-11-28,,,openmeteo_fetch,400 Client Error: Bad Request for url: https://api.open-meteo.com/v1/forecast?latitude=37.6213&longitude=-122.379&daily=temperature_2m_max&temperature_unit=fahrenheit&timezone=America%2FLos_Angeles&start_date=2026-11-28&end_date=2026-11-28&forecast_days=7
 17,2026-11-28T04:41:06Z,KSEA,2026-11-28,,,openmeteo_fetch,400 Client Error: Bad Request for url: https://api.open-meteo.com/v1/forecast?latitude=47.4502&longitude=-122.3088&daily=temperature_2m_max&temperature_unit=fahrenheit&timezone=America%2FLos_Angeles&start_date=2026-11-28&end_date=2026-11-28&forecast_days=7
 18,2026-11-28T04:41:06Z,KDCA,2026-11-28,,,openmeteo_fetch,400 Client Error: Bad Request for url: https://api.open-meteo.com/v1/forecast?latitude=38.8512&longitude=-77.0402&daily=temperature_2m_max&temperature_unit=fahrenheit&timezone=America%2FNew_York&start_date=2026-11-28&end_date=2026-11-28&forecast_days=7
+1,2026-11-28T14:03:32Z,KATL,2026-11-28,,,openmeteo_fetch,"HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=15)"
+2,2026-11-28T14:03:32Z,KAUS,2026-11-28,,,openmeteo_fetch,"HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=15)"
+3,2026-11-28T14:03:32Z,KBOS,2026-11-28,,,openmeteo_fetch,"HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=15)"
+4,2026-11-28T14:03:32Z,KMDW,2026-11-28,,,openmeteo_fetch,"HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=15)"
+5,2026-11-28T14:03:32Z,KDFW,2026-11-28,,,openmeteo_fetch,"HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=15)"
+6,2026-11-28T14:03:32Z,KDEN,2026-11-28,,,openmeteo_fetch,"HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=15)"
+7,2026-11-28T14:03:32Z,KIAH,2026-11-28,,,openmeteo_fetch,"HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=15)"
+8,2026-11-28T14:03:32Z,KLAS,2026-11-28,,,openmeteo_fetch,"HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=15)"
+9,2026-11-28T14:03:32Z,KLAX,2026-11-28,,,openmeteo_fetch,"HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=15)"
+10,2026-11-28T14:03:32Z,KMIA,2026-11-28,,,openmeteo_fetch,"HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=15)"
+11,2026-11-28T14:03:32Z,KMSP,2026-11-28,,,openmeteo_fetch,"HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=15)"
+12,2026-11-28T14:03:32Z,KMSY,2026-11-28,,,openmeteo_fetch,"HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=15)"
+13,2026-11-28T14:03:32Z,KNYC,2026-11-28,,,openmeteo_fetch,"HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=15)"
+14,2026-11-28T14:03:32Z,KOKC,2026-11-28,,,openmeteo_fetch,"HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=15)"
+15,2026-11-28T14:03:32Z,KPHL,2026-11-28,,,openmeteo_fetch,"HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=15)"
+16,2026-11-28T14:03:32Z,KPHX,2026-11-28,,,openmeteo_fetch,"HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=15)"
+17,2026-11-28T14:03:32Z,KSAT,2026-11-28,,,openmeteo_fetch,"HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=15)"
+18,2026-11-28T14:03:32Z,KSFO,2026-11-28,,,openmeteo_fetch,"HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=15)"
+19,2026-11-28T14:03:32Z,KSEA,2026-11-28,,,openmeteo_fetch,400 Client Error: Bad Request for url: https://api.open-meteo.com/v1/forecast?latitude=47.4502&longitude=-122.3088&daily=temperature_2m_max&temperature_unit=fahrenheit&timezone=America%2FLos_Angeles&start_date=2026-11-28&end_date=2026-11-28&forecast_days=7
+20,2026-11-28T14:03:32Z,KDCA,2026-11-28,,,openmeteo_fetch,400 Client Error: Bad Request for url: https://api.open-meteo.com/v1/forecast?latitude=38.8512&longitude=-77.0402&daily=temperature_2m_max&temperature_unit=fahrenheit&timezone=America%2FNew_York&start_date=2026-11-28&end_date=2026-11-28&forecast_days=7
